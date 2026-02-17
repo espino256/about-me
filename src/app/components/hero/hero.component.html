@@ -1,0 +1,28 @@
+<section id="hero" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800 pt-20 px-4 sm:px-6 lg:px-8">
+  <div class="text-center max-w-2xl mx-auto">
+
+    <!-- Profile Image -->
+    <div class="mb-8">
+      <img
+        [src]="imageUrl"
+        [alt]="imageAlt"
+        class="mx-auto rounded-full w-40 h-40 sm:w-48 sm:h-48 object-cover shadow-lg border-4 border-blue-500 dark:border-blue-400 hover:shadow-2xl transition duration-300" />
+    </div>
+
+    <!-- Name -->
+    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white mb-4">
+      {{ name }}
+    </h1>
+
+    <!-- Title/Subtitle -->
+    <p class="text-lg sm:text-xl lg:text-2xl text-gray-600 dark:text-gray-300 mb-8">
+      {{ title }}
+    </p>
+
+    <!-- CTA Button -->
+    <a href="#contact"
+       class="inline-block bg-blue-500 hover:bg-blue-600 dark:bg-blue-600 dark:hover:bg-blue-700 text-white font-semibold px-6 sm:px-8 py-3 rounded-lg transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 dark:focus:ring-offset-gray-900">
+      Get In Touch
+    </a>
+  </div>
+</section>

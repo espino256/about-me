@@ -1,0 +1,81 @@
+<nav class="bg-white dark:bg-gray-900 shadow-md fixed w-full z-50 top-0">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <h1 class="text-xl sm:text-2xl font-bold text-gray-800 dark:text-white flex-shrink-0">
+        My Portfolio
+      </h1>
+
+      <div class="hidden md:flex space-x-3 lg:space-x-6 items-center">
+        <a href="#about"
+           class="text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-400 px-2 py-1 rounded transition duration-300"
+           aria-label="Go to about section">
+          About
+        </a>
+        <a href="#skills"
+           class="text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-400 px-2 py-1 rounded transition duration-300"
+           aria-label="Go to skills section">
+          Skills
+        </a>
+        <a href="#projects"
+           class="text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-400 px-2 py-1 rounded transition duration-300"
+           aria-label="Go to projects section">
+          Projects
+        </a>
+        <a href="#contact"
+           class="text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-400 px-2 py-1 rounded transition duration-300"
+           aria-label="Go to contact section">
+          Contact
+        </a>
+      </div>
+
+      <div class="flex items-center space-x-4">
+        <button
+          (click)="toggleDarkMode()"
+          [attr.aria-pressed]="isDarkMode()"
+          aria-label="Toggle dark mode"
+          class="bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 px-3 py-2 rounded transition duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-400 dark:focus:ring-offset-gray-900">
+          @if (isDarkMode()) {
+            Dark
+          } @else {
+            Light
+          }
+        </button>
+
+        <button
+          (click)="toggleMobileMenu()"
+          [attr.aria-expanded]="isMobileMenuOpen()"
+          aria-label="Toggle mobile menu"
+          class="md:hidden bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-400 transition duration-300">
+          <span class="block w-6 h-0.5 bg-gray-800 dark:bg-white mb-1"></span>
+          <span class="block w-6 h-0.5 bg-gray-800 dark:bg-white mb-1"></span>
+          <span class="block w-6 h-0.5 bg-gray-800 dark:bg-white"></span>
+        </button>
+      </div>
+    </div>
+
+    @if (isMobileMenuOpen()) {
+      <div class="md:hidden pb-4 border-t border-gray-200 dark:border-gray-700">
+        <a href="#about"
+           (click)="closeMobileMenu()"
+           class="block text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 px-2 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400 transition duration-300">
+          About
+        </a>
+        <a href="#skills"
+           (click)="closeMobileMenu()"
+           class="block text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 px-2 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400 transition duration-300">
+          Skills
+        </a>
+        <a href="#projects"
+           (click)="closeMobileMenu()"
+           class="block text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 px-2 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400 transition duration-300">
+          Projects
+        </a>
+        <a href="#contact"
+           (click)="closeMobileMenu()"
+           class="block text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 px-2 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400 transition duration-300">
+          Contact
+        </a>
+      </div>
+    }
+  </div>
+</nav>
